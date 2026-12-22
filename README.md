@@ -169,6 +169,8 @@ strict-ready and the job warns. Unsigned builds install nothing.
 
 - [SimpleOTAClient for Arduino](https://github.com/wassie-dev/simpleOTAClient-Arduino)
 - [SimpleOTA component for ESP-IDF](https://github.com/wassie-dev/simpleOTAClient-ESP-IDF)
+- [Arduino starter template](https://github.com/wassie-dev/simpleOTA-starter-arduino)
+- [ESP-IDF starter template](https://github.com/wassie-dev/simpleOTA-starter-esp-idf)
 - [Developer API reference](https://wiki.simpleota.com/api/developer-api/)
 
 ## License
